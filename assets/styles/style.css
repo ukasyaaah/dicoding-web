@@ -1,0 +1,146 @@
+/* CSS */
+:root {
+  font-family: Inter, sans-serif;
+  font-feature-settings: 'liga' 0, 'calt' 0, 'cv11' 1, 'cv05' 1; /* fix for Chrome */
+
+}
+@supports (font-variation-settings: normal) {
+  :root { font-family: InterVariable, sans-serif; }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a:hover {
+  font-weight: bold;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.jumbotron {
+  padding: 60px;
+  font-size: 20px;
+  background-color: #6f4614;
+  color: white;
+  text-align: center;
+}
+
+h3,
+h2 {
+  color: #eb8100;
+}
+
+nav {
+  background-color: #eb8100;
+  padding: 5px;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+
+  color: white;
+}
+
+nav a:hover {
+  font-weight: bold;
+}
+
+nav li {
+  list-style-type: none;
+}
+
+nav ul {
+  gap: 2rem;
+  padding-inline: 4rem;
+  display: flex;
+}
+
+header {
+  display: inline;
+}
+
+.profile {
+  header {
+    text-align: center;
+  }
+
+  img {
+    width: 200px;
+  }
+}
+
+.card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+
+  padding: 20px;
+}
+
+.featured-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+#content {
+  display: flex;
+  flex: 5;
+  flex-flow: column nowrap;
+  gap: 1rem 2rem;
+}
+
+aside {
+  flex: 1;
+}
+
+@media screen and (max-width: 1000px) {
+  #content,
+  aside {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  main {
+    flex-flow: column nowrap;
+  }
+
+  mains aside{
+    align-self: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  nav ul{
+    justify-content: center;
+  }
+
+  main  aside{
+    align-self: stretch;
+  }
+}
+
+footer {
+  background-color: #eb8100;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+}
